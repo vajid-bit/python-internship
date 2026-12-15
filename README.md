@@ -38,4 +38,6 @@ Prepared a report containing the Python programs, output screenshots, and Google
 - GitHub
 
 ## Author
-Python Winter Internship Student
+student 
+##google collab link
+Link : https://colab.research.google.com/drive/1Oyz0Z90TlkeYJTknJijeUOH-t8HcbSiL?usp=sharing
