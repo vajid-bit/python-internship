@@ -1,8 +1,6 @@
-# python-internship
-week 1 activity task python basics
-# Python Winter Internship – Week 1
 
-## Project Overview
+
+## python Overview
 This repository contains the Python programs developed as part of my Week 1 Python Basics internship tasks.
 
 ## Objectives
