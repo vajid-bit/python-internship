@@ -4,7 +4,7 @@ sub3=float(input("enter the sub 3 marks:"))
 sub4=float(input("enter the sub 4 marks:"))
 sub5=float(input("enter the sub 5 marks:"))
 
-if any(mark < 0 or mark >=101 for mark in [sub1,sub2,sub3,sub4,sub5,]):
+if any(mark < 0 or mark >100 for mark in [sub1,sub2,sub3,sub4,sub5]):
   print("\nINVALID MARKS !!!")
   print("\nenter the marks inside the range of 0 to 100")
 else:
@@ -14,11 +14,11 @@ else:
   print("total percentage of student %:",percentage,"%")
   if percentage>=90:
     grade ="A"
-  elif percentage>=75<90:
+  elif percentage>=75:
     grade ="B"
-  elif percentage>=60<75:
+  elif percentage>=60:
     grade ="C"
-  elif percentage>=35<60:
+  elif percentage>=35:
     grade ="D"
   else:
     grade ="FAIL"
