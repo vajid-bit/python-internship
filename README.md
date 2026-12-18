@@ -22,7 +22,7 @@ Developed a Python calculator that performs:
 - Multiplication
 - Division
 - Division-by-zero error handling
--program 1 -- calculator.py
+- program 1 -- calculator.py
 
 ### Objective 3: Student Marks Calculator
 Developed a Python program that:
@@ -31,11 +31,11 @@ Developed a Python program that:
 - Calculates total marks out of 500.
 - Calculates percentage.
 - Assigning a grade based on the percentage.
-- above 90 = A grade
-- >75 = B grade 
-- >60 = C grade
-- >35 = D grade
-- below 35= FAIL 
+- above 90 >= A grade
+- % >75 = B grade 
+- % >60 = C grade
+- % >35 = D grade
+- % below 35= FAIL 
 - program 2 -- student's marks
 
 
