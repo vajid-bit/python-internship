@@ -11,7 +11,7 @@ Learned about:
 - Variables
 - Data Types( int, float, str, )
 - If-Else Statements
-- inputs ()
+- inputs ( )
 
 Official Python Tutorial: https://docs.python.org/3/tutorial/introduction.html
 
