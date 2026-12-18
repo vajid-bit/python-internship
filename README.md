@@ -1,6 +1,6 @@
 
 
-## python Overview
+## YUVA week 1 internship task Python basics
 This repository contains the Python programs developed as part of my Week 1 Python Basics internship tasks.
 
 ## Objectives
