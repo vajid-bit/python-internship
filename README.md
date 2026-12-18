@@ -27,7 +27,7 @@ Developed a Python program that:
 - Calculates total marks.
 - Calculates percentage.
 - Assigns a grade based on the percentage.
-- Checks for invalid marks.
+
 
 ### Objective 4: Report
 Prepared a report containing the Python programs, output screenshots, and Google Colab notebook link.
@@ -38,7 +38,7 @@ Prepared a report containing the Python programs, output screenshots, and Google
 - GitHub
 
 ## Author
-student 
+T.vazid hussain 
 
-## google collab link
+## google notebook link
 Link : https://colab.research.google.com/drive/1Oyz0Z90TlkeYJTknJijeUOH-t8HcbSiL?usp=sharing
